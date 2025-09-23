@@ -397,4 +397,5 @@ async function initApp() {
 document.addEventListener('DOMContentLoaded', initApp);
 
 // Global function to make it accessible from HTML onclick
+
 window.showSimilarProducts = showSimilarProducts;
