@@ -9,6 +9,8 @@ let allProducts = [];
 let allUsers = [];
 let filteredProducts = [];
 
+
+
 // DOM Elements
 const elements = {
     userSelect: document.getElementById('userSelect'),
@@ -203,6 +205,7 @@ function displayRecommendations(recommendations, title) {
         elements.recommendationsGrid.innerHTML = '<p>No recommendations available.</p>';
         return;
     }
+
     
     recommendations.forEach(product => {
         const card = createProductCard(product, true);
